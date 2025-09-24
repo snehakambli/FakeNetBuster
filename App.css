@@ -1,0 +1,232 @@
+body, html, #root, .main-bg {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+
+  /* Updated radial gradient for vibrant purple glow */
+  background: radial-gradient(circle at 30% 20%, #4a2992 0%, #5411b9 50%, #1f1441 100%);
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Subtle hexagonal pattern overlay with transparency */
+body::before {
+  content: "";
+  position: fixed;
+  z-index: 0;
+  pointer-events: none;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: url('https://www.transparenttextures.com/patterns/cubes.png');
+  opacity: 0.05; /* Adjust opacity for subtlety */
+}
+
+/* Ensure content appears above overlay */
+.center-content, .login-box, h1, .subtitle, .btn-group, form {
+  position: relative;
+  z-index: 1;
+}
+
+/* Your existing copied styles below */
+
+.center-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 64px;
+}
+
+.login-logo {
+  width: 102px;
+  height: 102px;
+  margin-bottom: 24px;
+  margin-top: -16px;
+}
+
+.title {
+  font-size: 2.9rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #bee4fe;
+  font-size: 1.16rem;
+  font-weight: 500;
+  margin-bottom: 27px;
+  margin-top: 8px;
+  text-align: center;
+  max-width: 400px;
+  line-height: 1.6;
+}
+
+.btn-group {
+  display: flex;
+  margin-bottom: 42px;
+}
+
+.selected-btn, .default-btn {
+  font-size: 1.09rem;
+  padding: 0.8em 2.6em;
+  font-weight: 700;
+  outline: none;
+  border: none;
+}
+.selected-btn {
+  background: linear-gradient(90deg, #40c5ff 0%, #4e6aff 90%);
+  color: #fff;
+  border-radius: 14px 0 0 14px;
+  box-shadow: 0 2px 18px #1da3fa44;
+}
+.default-btn {
+  background: rgba(85,80,180,0.47);
+  color: #e2eeff;
+  border-radius: 0 14px 14px 0;
+  margin-left: -4px;
+}
+
+.login-box {
+  width: 410px;
+  max-width: 98vw;
+  background: rgba(56,34,90,0.59);
+  border-radius: 22px;
+  box-shadow: 0 4px 32px 0 rgba(53,36,98,0.38);
+  padding: 38px 36px 34px 36px;
+  margin-top: 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  backdrop-filter: blur(3px);
+  border: 1.2px solid rgba(208, 222, 255, 0.10);
+}
+.login-box h2 {
+  font-size: 1.69rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.desc {
+  font-size: 1.09rem;
+  color: #e2e6ff;
+  margin-bottom: 28px;
+}
+.input-label {
+  font-size: 1.08rem;
+  color: #b4cdfb;
+  margin-bottom: 7px;
+  margin-top: 17px;
+  font-weight: 600;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1.02rem;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 8px;
+  background: rgba(58,47,100,0.4);
+  color: #fff;
+  outline: none;
+  box-shadow: 0 1px 8px rgba(18,58,190,0.042);
+}
+
+.start-btn {
+  width: 100%;
+  background: linear-gradient(90deg,#40c5ff 15%,#4e6aff 90%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.18rem;
+  padding: 14px 0;
+  margin-top: 26px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 2px 18px #1da3fa33;
+  transition: background .14s;
+}
+
+.detection-page {
+  max-width: 450px;
+  margin: 40px auto;
+  background: #fff;
+  color: #23202c;
+  border-radius: 18px;
+  box-shadow: 0 2px 20px rgba(58, 40, 108, 0.08);
+  padding: 3rem 2rem;
+  font-family: 'Montserrat', Arial, sans-serif;
+  text-align: center;
+}
+.input-row, .terms-row {
+  margin: 1.5rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.input-url {
+  width: 80%;
+  padding: 0.8em 1em;
+  font-size: 1.05em;
+  border-radius: 16px;
+  border: 1px solid #bbb;
+}
+.input-file {
+  margin: 1.5rem 0 0.5rem 0;
+  width: 100%;
+}
+.upload-btn {
+  background: transparent;
+  font-size: 1.7em;
+  border: none;
+  color: #0057b7;
+  margin-left: 0.5em;
+  cursor: pointer;
+}
+.scan-btn {
+  background: linear-gradient(90deg, #06b6d4 0%, #3b82f6 100%);
+  color: #fff;
+  border: none;
+  font-size: 1.2em;
+  padding: 0.85em 0;
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 1.8em;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.beta-tag {
+  background: #3b82f6;
+  color: #fff;
+  border-radius: 7px;
+  font-size: 0.8em;
+  margin-left: 8px;
+  padding: 0.1em 0.6em;
+}
+.back-btn {
+  background: #eee;
+  color: #232;
+  padding: 0.6em 2.5em;
+  border: none;
+  border-radius: 8px;
+  margin-top: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .detection-page {
+    padding: 1.5rem .3rem;
+    max-width: 98vw;
+  }
+}

@@ -1,0 +1,106 @@
+.certificate-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #8e34f0, #5417b4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.certificate-card {
+  background: white;
+  border-radius: 24px;
+  max-width: 460px;
+  padding: 3rem;
+  box-shadow: 0 6px 18px rgba(143, 78, 234, 0.15);
+  text-align: center;
+}
+
+.certificate-icon {
+  margin: 0 auto 1.5rem;
+  width: 62px;
+  height: 62px;
+  background: linear-gradient(135deg, #8045cc, #6a34bf);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.certificate-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 900;
+  color: #5e21a0;
+  margin-bottom: 0.5rem;
+}
+
+.certificate-subtitle {
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #7e4dd3;
+  margin-bottom: 2rem;
+}
+
+.certificate-dropzone {
+  border: 2px dashed #7c44de;
+  border-radius: 18px;
+  padding: 2.5rem 1rem;
+  cursor: pointer;
+  color: #824de1;
+  user-select: none;
+  margin-bottom: 2rem;
+}
+
+.certificate-dropzone .dropzone-content {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.certificate-scan-button {
+  background: linear-gradient(90deg, #7c44de, #642dc7);
+  color: white;
+  border: none;
+  border-radius: 18px;
+  padding: 1.15rem 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 5px 15px rgba(124, 68, 222, 0.4);
+  transition: background-color 0.3s ease;
+}
+
+.certificate-scan-button:hover {
+  background: linear-gradient(90deg, #642dc7, #7c44de);
+}
+
+.certificate-policy {
+  margin-top: 1.5rem;
+  background: #f0ebff;
+  padding: 1rem;
+  border-radius: 12px;
+  color: #744faa;
+  font-size: 0.95rem;
+}
+
+.certificate-back-wrapper {
+  margin-top: 1.75rem;
+  text-align: center;
+}
+
+.certificate-back-button {
+  background: #f0ebff;
+  border: none;
+  color: #7b3ede;
+  padding: 0.85rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 18px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(124, 68, 222, 0.3);
+}
+
+.certificate-back-button:hover {
+  background: #e4dbff;
+}

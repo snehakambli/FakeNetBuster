@@ -1,0 +1,14 @@
+.deepfake-videos-page {
+  padding: 24px;
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.deepfake-back-btn {
+  margin-top: 24px;
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}

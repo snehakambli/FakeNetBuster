@@ -1,0 +1,140 @@
+.det-purple-bg {
+  min-height: 100vh;
+  background: radial-gradient(ellipse at top left, #a18cd1 0%, #fbc2eb 100%), #4527a0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.det-fancy-card {
+  background: #fff;
+  border-radius: 22px;
+  box-shadow: 0 10px 44px 8px rgba(137, 98, 249, 0.11);
+  padding: 3.8rem 2.7rem;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  margin: 0 1rem;
+  position: relative;
+}
+
+.det-icon-circle {
+  margin: 0 auto 1.2rem auto;
+  background: linear-gradient(135deg, #a259ff 25%, #7d3cff 100%);
+  border-radius: 50%;
+  width: 62px;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.det-bold-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #4013b7;
+  margin-bottom: 0.4rem;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.det-subtext {
+  font-size: 1.07rem;
+  color: #222;
+  margin-bottom: 1.5rem;
+}
+
+.det-dropzone {
+  display: block;
+  border: 2px dashed #a259ff;
+  border-radius: 18px;
+  padding: 2.3em 0.2em 1.4em 0.2em;
+  margin-bottom: 1.8em;
+  cursor: pointer;
+  background: #faf7fe;
+  transition: border-color 0.2s;
+}
+
+.det-dropzone:focus,
+.det-dropzone:hover {
+  border-color: #4013b7;
+  outline: none;
+}
+
+.det-drop-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #a259ff;
+}
+
+.det-drop-choose {
+  color: #4013b7;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.det-file-note {
+  color: #9966f7;
+  font-size: 0.98rem;
+  margin-top: 0.7em;
+}
+
+.pretty-scan-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #a259ff 0%, #7d3cff 100%);
+  color: #fff;
+  font-size: 1.19em;
+  font-weight: 800;
+  padding: 1em 0;
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 2px 20px rgba(137, 98, 249, 0.10);
+  letter-spacing: 0.9px;
+  margin-bottom: 1.1em;
+  margin-top: 0.2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  position: relative;
+}
+
+.scan-icon {
+  font-size: 1.3em;
+  margin-right: 2px;
+  vertical-align: middle;
+} 
+
+.det-policy {
+  background: linear-gradient(90deg, #f2ebfe 0%, #efedff 100%);
+  color: #7d3cff;
+  border-radius: 12px;
+  padding: 0.7em 1em;
+  margin-bottom: 1.1em;
+  font-size: 1em;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-align: left;
+  justify-content: left;
+}
+
+.det-back-btn {
+  margin-top: 0.5em;
+  background: #f5f4fd;
+  color: #4e2e79;
+  border: none;
+  border-radius: 12px;
+  padding: 0.75em 2.7em;
+  font-size: 1.09em;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background 0.16s;
+}
+
+.det-back-btn:hover {
+  background: #eeecfa;
+}
+
